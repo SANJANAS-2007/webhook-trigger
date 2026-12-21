@@ -13,7 +13,7 @@ pipeline {
             steps {
                 echo 'Running first.py...'
                 bat 'C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\python.exe first.py'
-'
+
             }
         }
 
